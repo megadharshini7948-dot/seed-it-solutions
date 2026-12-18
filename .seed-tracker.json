@@ -148,16 +148,16 @@
       "questionId": "Q0.14",
       "title": "ASCII Code to Character",
       "level": 1,
-      "category": "Math",
-      "difficulty": "Beginner",
+      "category": "General",
+      "difficulty": "Easy",
       "language": "python",
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/Math/Q0.14-ascii-code-to-character",
-      "lastSolvedAt": "2026-12-17T10:09:12.221Z"
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-18T03:18:47.127Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T03:18:26.321Z"
+  "lastSynced": "2026-12-18T03:18:47.127Z"
 }
