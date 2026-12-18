@@ -156,8 +156,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-18T03:27:56.407Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "lastSolvedAt": "2026-12-18T05:11:42.292Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T03:27:56.407Z"
+  "lastSynced": "2026-12-18T05:11:42.292Z"
 }
