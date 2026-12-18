@@ -182,8 +182,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
       "lastSolvedAt": "2026-12-18T05:18:09.024Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-18T05:25:18.139Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T05:18:09.024Z"
+  "lastSynced": "2026-12-18T05:25:18.140Z"
 }
