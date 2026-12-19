@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-16%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-17%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-13-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 16 solutions
+- **PYTHON**: 17 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-19 | [Q0.35 - Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) |
 | 2026-12-18 | [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) |
 | 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) |
 | 2026-12-18 | [Q0.6 - Read and Print Character](./Problems/Level-1/Math/Q0.6-read-and-print-character) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.6-read-and-print-character) |
@@ -34,7 +35,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (16 Problems)</b></summary>
+<summary><b>Level 1 (17 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
@@ -52,6 +53,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.14 — ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) `Easy` · python
 - [Q0.15 — Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) `Beginner` · python
 - [Q0.16 — Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) `Beginner` · python
+- [Q0.35 — Check Divisibility by 3](./Problems/Level-1/General/Q0.35-check-divisibility-by-3) `Easy` · python
 
 </details>
 
