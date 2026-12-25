@@ -358,9 +358,9 @@
       "folderPath": "Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern",
       "lastSolvedAt": "2026-12-23T01:46:00.890Z"
     },
-    "Q0.268": {
-      "questionId": "Q0.268",
-      "title": "Swap First and Last Words in Sentence",
+    "Q0.269": {
+      "questionId": "Q0.269",
+      "title": "Most Frequent Character in String",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -368,10 +368,10 @@
       "languages": [
         "python"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence",
-      "lastSolvedAt": "2026-12-25T02:40:27.773Z"
+      "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
+      "lastSolvedAt": "2026-12-25T02:40:29.343Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T02:40:27.773Z"
+  "lastSynced": "2026-12-25T02:40:29.344Z"
 }
