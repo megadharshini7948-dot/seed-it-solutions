@@ -461,8 +461,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.271-print-duplicate-characters-in-string",
       "lastSolvedAt": "2026-12-30T01:52:08.065Z"
+    },
+    "Q0.174": {
+      "questionId": "Q0.174",
+      "title": "Find Maximum Digit in a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
+      "lastSolvedAt": "2026-12-30T01:58:32.024Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T01:52:08.065Z"
+  "lastSynced": "2026-12-30T01:58:32.024Z"
 }
